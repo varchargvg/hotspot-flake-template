@@ -1,6 +1,14 @@
 
 # nixos-hotspot
 
+
+
+## Warnings
+
+This repo is just a Template which worked for my system which had some hardcoded values, it may not work for everyone
+The hotspot does not start on boot.
+
+
 A NixOS module that shares your Wi-Fi connection as a hotspot **from the same
 Wi-Fi card**, so you can be connected to a network (for example a hostel,
 dorm or office Wi-Fi) and share it with a phone or another laptop at the
@@ -123,7 +131,3 @@ your `flake.lock` keeps pointing at the older version.
 
 
 
-## Warnings
-
-This repo is just a Template which worked for my system which had some hardcoded values, it may not work for everyone
-The hotspot does not start on boot.
