@@ -120,4 +120,10 @@ your `flake.lock` keeps pointing at the older version.
    sudo hotspot-stop
    ```
 
-The hotspot does not start on boot. It needs an existing
+
+
+
+## Warnings
+
+This repo is just a Template which worked for my system which had some hardcoded values, it may not work for everyone
+The hotspot does not start on boot.
