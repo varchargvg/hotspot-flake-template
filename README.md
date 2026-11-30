@@ -1,5 +1,5 @@
 
-# nixos-hotspot
+# nixos hotspot template flake
 
 
 
@@ -8,6 +8,8 @@
 This repo is just a Template which worked for my system which had some hardcoded values, it may not work for everyone
 The hotspot does not start on boot.
 
+
+## Gist
 
 A NixOS module that shares your Wi-Fi connection as a hotspot **from the same
 Wi-Fi card**, so you can be connected to a network (for example a hostel,
